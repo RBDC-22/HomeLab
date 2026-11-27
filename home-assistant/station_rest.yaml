@@ -1,0 +1,56 @@
+# A coller dans configuration.yaml. Remplace IP_DE_LA_STATION. S il existe deja une ligne "rest:", ne colle que ce qui est SOUS elle.
+rest:
+  - resource: http://IP_DE_LA_STATION/json
+    scan_interval: 30
+    timeout: 10
+    sensor:
+      - name: "Station S3 température"
+        unique_id: station_s3_temperature
+        value_template: "{{ value_json.temperature }}"
+        availability: "{{ value_json.temperature is not none }}"
+        unit_of_measurement: "°C"
+        device_class: temperature
+        state_class: measurement
+      - name: "Station S3 humidité"
+        unique_id: station_s3_humidity
+        value_template: "{{ value_json.humidity }}"
+        availability: "{{ value_json.humidity is not none }}"
+        unit_of_measurement: "%"
+        device_class: humidity
+        state_class: measurement
+      - name: "Station S3 pression mer"
+        unique_id: station_s3_pressure_sea
+        value_template: "{{ value_json.pressure_sea }}"
+        availability: "{{ value_json.pressure_sea is not none }}"
+        unit_of_measurement: "hPa"
+        device_class: atmospheric_pressure
+        state_class: measurement
+      - name: "Station S3 luminosité"
+        unique_id: station_s3_lux
+        value_template: "{{ value_json.lux }}"
+        availability: "{{ value_json.lux is not none }}"
+        unit_of_measurement: "lx"
+        device_class: illuminance
+        state_class: measurement
+      - name: "Station S3 point de rosée"
+        unique_id: station_s3_dew_point
+        value_template: "{{ value_json.dew_point }}"
+        availability: "{{ value_json.dew_point is not none }}"
+        unit_of_measurement: "°C"
+        device_class: temperature
+        state_class: measurement
+      - name: "Station S3 tendance pression"
+        unique_id: station_s3_trend
+        value_template: "{{ value_json.trend }}"
+        availability: "{{ value_json.trend is not none }}"
+        unit_of_measurement: "hPa/3h"
+        state_class: measurement
+      - name: "Station S3 prévision"
+        unique_id: station_s3_forecast
+        value_template: "{{ value_json.forecast }}"
+      - name: "Station S3 signal Wi-Fi"
+        unique_id: station_s3_rssi
+        value_template: "{{ value_json.rssi }}"
+        unit_of_measurement: "dBm"
+        device_class: signal_strength
+        state_class: measurement

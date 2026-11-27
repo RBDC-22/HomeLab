@@ -1,0 +1,6 @@
+# A coller dans configuration.yaml. Remplace IP_DE_LA_TELECOMMANDE et light.salon. Une seule ligne "rest_command:" dans tout le fichier.
+rest_command:
+  telecommande_etat:
+    url: "http://IP_DE_LA_TELECOMMANDE/etat?s={{ states('light.salon') }}&b={{ state_attr('light.salon', 'brightness') | int(0) }}"
+    method: get
+    timeout: 5

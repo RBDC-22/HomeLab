@@ -1,0 +1,10 @@
+# Automatisation : Parametres > Automatisations > Creer > trois points > Modifier en YAML, coller, enregistrer.
+# Son nom doit rester "Telecommande etat" : la telecommande l'appelle par automation.telecommande_etat.
+alias: Telecommande etat
+description: Renvoie l'etat des lampes a la telecommande a chaque changement
+triggers:
+  - trigger: state
+    entity_id: light.salon
+actions:
+  - action: rest_command.telecommande_etat
+mode: queued

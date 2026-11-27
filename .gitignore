@@ -1,0 +1,8 @@
+# Reglages personnels : Wi-Fi, jeton Home Assistant, cles. Ne jamais les publier.
+config.h
+# Depot LILYGO telecharge par install.sh (bibliotheques de la T-Pico)
+telecommande/Lilygo-T-Pico2/
+# PlatformIO et editeurs
+.pio/
+.vscode/
+*.bak
