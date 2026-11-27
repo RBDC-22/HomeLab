@@ -230,7 +230,7 @@ Limites connues :
 
 ## Boîtiers imprimés
 
-Le dossier [`boitiers/`](boitiers/) contient les STL et les scripts Python qui les génèrent : un boîtier à trois compartiments pour la WeatherBox (fermé par 4 vis M2), une coque ouverte sur les côtés pour la télécommande, et pour le compagnon un support de bureau incliné et deux coques au choix ([`boitiers/compagnon/`](boitiers/compagnon/)). Des profils OrcaSlicer pour PETG sont dans `boitiers/profils/`. Voir [`boitiers/README.md`](boitiers/README.md) pour les cotes, l'orientation d'impression et l'état de chaque pièce.
+Le dossier [`boitiers/`](boitiers/) contient les STL et les scripts Python qui les génèrent : un boîtier à trois compartiments pour la WeatherBox (fermé par 4 vis M2), une coque ouverte sur les côtés pour la télécommande, et pour le compagnon une coque avec son support de bureau incliné ([`boitiers/compagnon/`](boitiers/compagnon/)). Des profils OrcaSlicer pour PETG sont dans `boitiers/profils/`. Voir [`boitiers/README.md`](boitiers/README.md) pour les cotes, l'orientation d'impression et l'état de chaque pièce.
 
 ## Licence
 

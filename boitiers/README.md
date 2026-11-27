@@ -1,6 +1,6 @@
 # Boîtiers à imprimer
 
-Un boîtier pour la WeatherBox et une coque pour la télécommande, chacun en deux pièces. Les boîtiers du compagnon sont décrits dans [`compagnon/README.md`](compagnon/README.md) et [`compagnon/esprit_s3/README.md`](compagnon/esprit_s3/README.md). Les STL sont générés par un script Python (numpy + scikit-image) : toutes les cotes sont en tête de script, et `python3 <script>.py` régénère les fichiers.
+Un boîtier pour la WeatherBox et une coque pour la télécommande, chacun en deux pièces. La coque du compagnon et son support de bureau sont décrits dans [`compagnon/README.md`](compagnon/README.md). Les STL sont générés par un script Python (numpy + scikit-image) : toutes les cotes sont en tête de script, et `python3 <script>.py` régénère les fichiers.
 
 | Boîtier | Fichiers | Dimensions | État |
 | --- | --- | --- | --- |
@@ -37,10 +37,9 @@ Trois compartiments côte à côte : la carte, le capteur de lumière derrière 
 ```bash
 pip install numpy scikit-image
 cd weatherbox && python3 boitier_s3.py
-PAS=0.25 python3 boitier_s3.py     # maillage plus fin, fichiers environ 2,5 fois plus lourds
 ```
 
-Les STL du dépôt sont maillés à 0,4 mm pour rester légers.
+Le boîtier de la WeatherBox est maillé à 0,25 mm (`PAS` en tête de script) : base de 69 Mo, couvercle de 39 Mo.
 
 ## Profils d'impression
 

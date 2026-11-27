@@ -13,8 +13,7 @@ from skimage.measure import marching_cubes
 import struct, sys
 
 # ------------------------------------------------------------------ parametres
-import os
-PAS = float(os.environ.get("PAS", "0.4"))   # finesse du maillage en mm : PAS=0.25 python3 ... pour un STL plus fin (et plus lourd)
+PAS     = 0.25          # resolution (mm)
 E       = 2.4           # epaisseur des parois
 RV      = 10.4          # rayon des aretes verticales exterieures
 RZ      = 4.0           # arrondi des aretes haut / bas
