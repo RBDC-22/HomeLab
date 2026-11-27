@@ -1,4 +1,4 @@
-# WeatherBox, télécommande et compagnon de bureau T-Pico
+# HomeLab : WeatherBox, télécommande et compagnon de bureau T-Pico
 
 Trois projets pour deux petites cartes, dont deux autour de [Home Assistant](https://www.home-assistant.io/) :
 
@@ -53,8 +53,8 @@ Si la station annonce les capteurs « absent » au démarrage, inverse les fils 
 ## Installation rapide
 
 ```bash
-git clone https://github.com/RBDC-22/Stations-S3-4-Telecommande-TC9-.git
-cd Stations-S3-4-Telecommande-TC9-
+git clone https://github.com/RBDC-22/HomeLab.git
+cd HomeLab
 bash install.sh
 ```
 
